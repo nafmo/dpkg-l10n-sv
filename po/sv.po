@@ -1,16 +1,16 @@
 # Translation of dpkg to Swedish
-# Copyright © 1999-2025 Software in the Public Interest
+# Copyright © 1999-2026 Software in the Public Interest
 # This file is distributed under the same license as the dpkg package.
 #
 # Daniel Nylander <po@danielnylander.se>, 2006, 2008.
-# Peter Krefting <peter@softwolves.pp.se>, 1999-2025.
+# Peter Krefting <peter@softwolves.pp.se>, 1999-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: dpkg 1.22.18\n"
+"Project-Id-Version: dpkg 1.22.22\n"
 "Report-Msgid-Bugs-To: debian-dpkg@lists.debian.org\n"
 "POT-Creation-Date: 2026-03-06 04:00+0100\n"
-"PO-Revision-Date: 2025-03-10 18:23+0100\n"
+"PO-Revision-Date: 2026-12-12 11:51+0100\n"
 "Last-Translator: Peter Krefting <peter@softwolves.pp.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -111,7 +111,7 @@ msgstr "fel vid skrivning till arkitekturlistan"
 #: lib/dpkg/atomic-file.c
 #, c-format
 msgid "cannot create base directory for %s"
-msgstr "kan skapa baskatalog för %s"
+msgstr "kan inte skapa baskatalog för %s"
 
 #: lib/dpkg/atomic-file.c
 #, c-format
@@ -1095,7 +1095,7 @@ msgstr "<okänd>"
 #: lib/dpkg/file.c
 #, c-format
 msgid "cannot open file %s"
-msgstr "kan inte ööpna filen %s"
+msgstr "kan inte öppna filen %s"
 
 #: lib/dpkg/file.c
 msgid "pager to show file"
@@ -1890,7 +1890,7 @@ msgstr "kan inte öka storlek på varbuf till %zu; den skulle spilla"
 
 #: lib/dpkg/varbuf.c
 msgid "error formatting string into varbuf variable"
-msgstr "felaktig formateringssträng i varbuf-variablen"
+msgstr "felaktig formateringssträng i varbuf-variabeln"
 
 #: src/common/force.c
 msgid "Set all force options"
@@ -2151,7 +2151,7 @@ msgstr "storleken på den symboliska länken ”%s” har ändrats från %jd til
 
 #: src/realpath/main.c
 msgid "need a pathname argument"
-msgstr "--%s behöver ett sökvägsnamnargument"
+msgstr "behöver ett sökvägsnamnargument"
 
 #: src/realpath/main.c
 #, c-format
@@ -2614,7 +2614,7 @@ msgstr "”%.255s” innehåller ingen kontrollkomponent ”%.255s”"
 #: src/deb/info.c
 #, c-format
 msgid "cannot open file '%.255s'"
-msgstr "kan inte ööpna filen ”%.255s”"
+msgstr "kan inte öppna filen ”%.255s”"
 
 #: src/deb/info.c
 #, c-format
@@ -2708,7 +2708,7 @@ msgstr ""
 "  -e|--control <deb> [<katalog>]   Extrahera kontrollinformation.\n"
 "  -x|--extract <deb> <katalog>     Extrahera filer.\n"
 "  -X|--vextract <deb> <katalog>    Extrahera och lista filer.\n"
-"  -R|--raw-extracct <deb> <ktalog> Extrahera kontrollinfo och filer.\n"
+"  -R|--raw-extract <deb> <katalog> Extrahera kontrollinfo och filer.\n"
 "  --ctrl-tarfile <deb>             Skapa styr-tarfil.\n"
 "  --fsys-tarfile <deb>             Skapa filsystem-tarfil.\n"
 "\n"
@@ -4160,7 +4160,7 @@ msgstr ""
 #, c-format
 msgid "unable to stat '%.255s' (which was about to be installed)"
 msgstr ""
-"kunde inte läsa status för ”%.255s” (vilket var just skulle installeras)"
+"kunde inte läsa status för ”%.255s” (som just skulle installeras)"
 
 #: src/main/archives.c
 #, c-format
@@ -4875,7 +4875,7 @@ msgstr "  %.250s tillhandahåller %.250s men kommer att avkonfigureras.\n"
 #: src/main/depcon.c
 #, c-format
 msgid "  %.250s provides %.250s but is %s.\n"
-msgstr "%.250s tillhandahåller %.250s men men är %s.\n"
+msgstr "  %.250s tillhandahåller %.250s men är %s.\n"
 
 #: src/main/depcon.c
 #, c-format
@@ -5061,7 +5061,7 @@ msgid ""
 " Please upgrade to at least dpkg %s, and then try again.\n"
 msgstr ""
 "Versionen av dpkg har inte stöd för %s.\n"
-" Uppgradera till åtminstone dpkg %s och försök sedna igen.\n"
+" Uppgradera till åtminstone dpkg %s och försök sedan igen.\n"
 
 #: src/main/enquiry.c
 #, c-format
@@ -5410,13 +5410,13 @@ msgstr ""
 "exkludering.\n"
 "  -O|--selected-only         Hoppa över paket ej valda för install./"
 "uppgrad.\n"
-"  -E|--skip-same-version     Hoppa över paket med samma installead version/"
+"  -E|--skip-same-version     Hoppa över paket med samma installerad version/"
 "ark.\n"
 "  -G|--refuse-downgrade      Hoppa över paket med tidigare version än "
 "install.\n"
 "  -B|--auto-deconfigure      Installera även om det förstör andra paket.\n"
 "  --[no-]triggers            Hoppa över eller tvinga hantering av utlösare.\n"
-"  --verify-format=<format>   Bekräfta utdataformat (stöds: 'rpm').\n"
+"  --verify-format=<format>   Utdataformat för bekräftelse (stöds: ”rpm”).\n"
 "  --no-pager                 Använd inte någon bläddrare.\n"
 "  --no-debsig                Försök inte verifiera paketsignaturer\n"
 "  --no-act|--dry-run|--simulate\n"
@@ -5888,7 +5888,7 @@ msgstr "kunde inte utföra setenv för utvecklarskript"
 
 #: src/main/script.c
 msgid "cannot set security execution context for maintainer script"
-msgstr "kan inte sätta säkerhetsexekveringssammanhang för för utvecklarskript"
+msgstr "kan inte sätta säkerhetsexekveringssammanhang för utvecklarskript"
 
 #: src/main/script.c
 #, c-format

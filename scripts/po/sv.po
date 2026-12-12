@@ -1,14 +1,14 @@
 # Translation of dpkg-dev to Swedish
-# Copyright © 2007-2025 Software in the Public Interest
+# Copyright © 2007-2026 Software in the Public Interest
 # This file is distributed under the same license as the dpkg package.
-# Peter Krefting <peter@softwolves.pp.se>, 2007-2025.
+# Peter Krefting <peter@softwolves.pp.se>, 2007-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: dpkg-dev 1.22.18\n"
+"Project-Id-Version: dpkg-dev 1.22.22\n"
 "Report-Msgid-Bugs-To: debian-dpkg@lists.debian.org\n"
 "POT-Creation-Date: 2026-03-06 04:01+0100\n"
-"PO-Revision-Date: 2025-06-04 01:21+0200\n"
+"PO-Revision-Date: 2026-12-11 22:59+0100\n"
 "Last-Translator: Peter Krefting <peter@softwolves.pp.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -1194,7 +1194,7 @@ msgstr ""
 "  -a<ark>                  förutsätt <ark> som värdarkitektur vid "
 "behandling\n"
 "                           av symbofilen.\n"
-"  -d                       visa felsökningsinformation under körnng.\n"
+"  -d                       visa felsökningsinformation under körning.\n"
 "  -?, --help               visa detta hjälpmeddelande.\n"
 "      --version            visa versionsnummer.\n"
 
@@ -2656,7 +2656,7 @@ msgstr "ändringsloggformatet %s är okänt: %s"
 #: scripts/Dpkg/Changelog/Parse.pm
 #, perl-format
 msgid "changelog format %s is not a Dpkg::Changelog class"
-msgstr "ändringsloggformatet %s är inte en Dpkg::Changelog-klasss"
+msgstr "ändringsloggformatet %s är inte en Dpkg::Changelog-klass"
 
 #: scripts/Dpkg/Changelog/Parse.pm
 #, perl-format
@@ -3633,7 +3633,7 @@ msgstr "bygger %s med befintlig %s"
 
 #: scripts/Dpkg/Source/Package/V1.pm scripts/Dpkg/Source/Package/V2.pm
 msgid "upstream signing key but no upstream tarball signature"
-msgstr "uppströmssigneringsnycklen, men ingen uppströms tarboll-signatur"
+msgstr "uppströmssigneringsnyckel, men ingen uppströms tarboll-signatur"
 
 #: scripts/Dpkg/Source/Package/V1.pm
 #, perl-format

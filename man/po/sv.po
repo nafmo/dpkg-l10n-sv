@@ -1,14 +1,14 @@
 # Translation of dpkg-man to Swedish
-# Copyright 1999-2025 Software in the Public Interest
+# Copyright 1999-2026 Software in the Public Interest
 # This file is distributed under the same license as the dpkg package.
-# Peter Krefting <peter@softwolves.pp.se>, 1999-2025.
+# Peter Krefting <peter@softwolves.pp.se>, 1999-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: dpkg-man 1.22.18\n"
+"Project-Id-Version: dpkg-man 1.22.22\n"
 "Report-Msgid-Bugs-To: debian-dpkg@lists.debian.org\n"
 "POT-Creation-Date: 2025-03-07 03:03+0100\n"
-"PO-Revision-Date: 2025-03-10 22:50+0100\n"
+"PO-Revision-Date: 2026-12-11 22:59+0100\n"
 "Last-Translator: Peter Krefting <peter@softwolves.pp.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -3173,7 +3173,7 @@ msgstr "I<ny-preinst> B<upgrade> I<gammal-version> I<ny-version>"
 #. type: textblock
 #: deb-preinst.pod
 msgid "Before the package is upgraded."
-msgstr "Innan paketet uppgaderas."
+msgstr "Innan paketet uppgraderas."
 
 #. type: =item
 #: deb-preinst.pod
@@ -3649,7 +3649,7 @@ msgstr ""
 #. type: =item
 #: deb-src-control.pod dsc.pod
 msgid "B<Description> I<short-description>"
-msgstr "B<Description:> I<kort-beskrivning>)"
+msgstr "B<Description:> I<kort-beskrivning>"
 
 #. type: textblock
 #: deb-src-control.pod dsc.pod
@@ -11568,7 +11568,7 @@ msgstr ""
 #. type: =item
 #: dpkg-buildpackage.pod
 msgid "B<-P>, B<--build-profiles=>I<profile>[B<,>...]"
-msgstr "B<-P>, B<--build-profile=>I<profil>[B<,>...]"
+msgstr "B<-P>, B<--build-profiles=>I<profil>[B<,>...]"
 
 #. type: textblock
 #: dpkg-buildpackage.pod
